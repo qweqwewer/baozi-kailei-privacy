@@ -1,0 +1,123 @@
+:root {
+  color-scheme: light;
+  --ink: #281b46;
+  --paper: #fffaf7;
+  --red: #f52540;
+  font-family: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box; }
+body, p, h1, h2 { margin: 0; }
+img { display: block; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #6636ca; outline-offset: 5px; }
+svg { width: 1.05em; height: 1.05em; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.symbols { position: absolute; width: 0; height: 0; }
+.wrap { width: min(84%, 1232px); margin-inline: auto; }
+header { position: absolute; z-index: 1; top: 0; width: 100%; }
+.bar, .brand, nav, .taptap, .pill, .game-title, .footer-inner, .email a {
+  display: flex; align-items: center;
+}
+.bar, .footer-inner { justify-content: space-between; }
+.bar { height: clamp(80px, 7.4vw, 112px); }
+.brand { font-size: clamp(17px, 1.32vw, 21px); font-weight: 750; gap: 12px; letter-spacing: .04em; }
+.brand img { border-radius: 12px; box-shadow: 0 2px 7px #48266417; }
+nav { gap: clamp(22px, 3vw, 52px); font-size: 15px; font-weight: 550; }
+nav a { padding-block: 10px; }
+.taptap { gap: 10px; border: 1px solid #36265263; border-radius: 40px; padding: 10px 19px; }
+.hero {
+  position: relative; isolation: isolate; display: flex; align-items: center;
+  min-height: clamp(580px, 45.7vw, 920px); padding: 98px 0 56px;
+  background: linear-gradient(155deg, #b2a6ff, #f8c9ee 58%, #ffe1bc);
+}
+.sky { position: absolute; z-index: -1; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 68% 50%; }
+.caption { display: flex; align-items: center; gap: 14px; font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; }
+.caption::before { content: ""; background: currentColor; width: 32px; height: 1.5px; }
+h1 {
+  margin: .21em 0 .26em -.055em;
+  font-size: clamp(66px, 6.35vw, 104px); font-weight: 800;
+  line-height: 1.09; letter-spacing: -.045em;
+}
+h1 span { display: inline-block; width: .2em; height: .2em; margin-left: .12em; border-radius: 50%; background: var(--red); }
+.lead { font-size: clamp(16px, 1.22vw, 20px); letter-spacing: .025em; line-height: 1.8; max-width: 50%; }
+.pill { width: fit-content; gap: 22px; padding: 0 25px; min-height: 50px; margin-top: 30px; background: var(--ink); color: white; border-radius: 48px; font-size: 15px; font-weight: 600; }
+.showcase { padding-block: clamp(60px, 7vw, 118px); }
+article { display: grid; align-items: center; grid-template-columns: 1.23fr 1fr; gap: 8%; }
+.artwork { border-radius: 26px; overflow: hidden; aspect-ratio: 1.4; background: #ecae73; }
+.artwork img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+.details { max-width: 420px; }
+.details .caption { color: #765780; letter-spacing: .14em; }
+.game-title { gap: 20px; margin: 25px 0 18px; }
+.game-title img { border-radius: 23%; }
+.game-title h2 { font-size: clamp(36px, 3.5vw, 54px); line-height: 1.15; letter-spacing: .015em; }
+.summary { line-height: 1.95; color: #50465d; font-size: 17px; text-wrap: pretty; }
+footer { background: #f3ebf7; }
+.footer-inner { padding-block: 48px; gap: 24px; }
+.email h2 { font-size: 15px; font-weight: 600; letter-spacing: .1em; margin-bottom: 8px; }
+.email a { font-size: clamp(21px, 2.2vw, 34px); font-weight: 650; gap: 12px; letter-spacing: -.02em; }
+.email svg { width: .76em; height: .76em; }
+.fine { display: grid; justify-items: end; gap: 12px; font-size: 14px; }
+small { font-size: 13px; color: #645974; }
+@media (hover:hover) {
+  nav a:not(.taptap):hover, footer a:hover { text-decoration: underline; text-underline-offset: .32em; }
+  .taptap:hover { background: #ffffff60; }
+  .pill:hover { background: #503280; }
+}
+@media (prefers-reduced-motion:no-preference) {
+  html { scroll-behavior: smooth; }
+  .pill, .taptap, a svg { transition: transform .25s ease, background .25s ease; }
+  a:hover svg { transform: translate(2px,-2px); }
+  .hero .pill:hover svg { transform: translateY(3px); }
+}
+@media (min-width: 2000px) {
+  .hero { min-height: 43.5vw; }
+  .intro, .bar { width: 72%; }
+}
+@media (max-width: 1080px) {
+  .wrap { width: 88%; }
+  .hero { min-height: 535px; }
+  .sky { object-position: 77% 50%; }
+  .lead { max-width: 50%; text-wrap: balance; }
+  article { gap: 6%; grid-template-columns: 1.08fr 1fr; }
+  .artwork { aspect-ratio: 1.12; }
+  .summary { font-size: 16px; }
+  .game-title img { width: 60px; height: 60px; }
+}
+@media (max-width: 780px) {
+  .bar { height: 76px; }
+  .brand { font-size: 16px; gap: 9px; }
+  .brand img { width: 35px; height: 35px; border-radius: 10px; }
+  nav { font-size: 13px; }
+  nav a:not(.taptap) { display: none; }
+  .taptap { padding: 9px 13px; gap: 6px; }
+  .hero {
+    min-height: 0; display: block; padding: 112px 0 min(78vw, 432px);
+    background: linear-gradient(155deg, #bcb4ff, #eed1fa 50%, #ffd7c6);
+  }
+  .sky {
+    top: auto; height: min(88vw, 486px); object-position: 94% center;
+    mask-image: linear-gradient(transparent, black 19%);
+    -webkit-mask-image: linear-gradient(transparent, black 19%);
+  }
+  h1 { font-size: clamp(34px, 10vw, 68px); line-height: 1.25; margin-top: .32em; letter-spacing: -.02em; }
+  h1 br { display: none; }
+  .lead { max-width: none; font-size: clamp(14px, 3.65vw, 17px); line-height: 1.7; letter-spacing: 0; }
+  .caption { font-size: 11px; gap: 11px; }
+  .hero .pill { display: none; }
+  article { grid-template-columns: 1fr; gap: 30px; }
+  .showcase { padding-block: 42px 54px; max-width: 546px; }
+  .artwork { border-radius: 18px; aspect-ratio: 1.45; }
+  .details { max-width: none; }
+  .game-title { gap: 14px; margin: 16px 0 12px; }
+  .game-title img { width: 54px; height: 54px; }
+  .game-title h2 { font-size: 33px; }
+  .pill { min-height: 47px; margin-top: 22px; }
+  .footer-inner { flex-direction: column; align-items: flex-start; padding-block: 32px; gap: 28px; }
+  .fine { justify-items: start; }
+}
+@media (max-width: 374px) {
+  .brand { font-size: 14px; }
+  .taptap { font-size: 12px; padding: 8px 10px; }
+}
