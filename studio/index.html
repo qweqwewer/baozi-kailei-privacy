@@ -5,20 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#b6a6f7">
   <title>折点创意工作室 · Zhedian Studio</title>
-  <meta name="description" content="折点创意工作室（Zhedian Studio）是《包子开擂》的开发团队。在这里了解我们的游戏，前往 TapTap，或向我们反馈游戏体验。">
+  <meta name="description" content="折点创意工作室（Zhedian Studio）开发了休闲游戏《喵喵果摊》和《包子开擂》。观看实机演示，了解玩法和试玩信息，查看隐私政策或联系我们。">
   <link rel="canonical" href="https://qweqwewer.github.io/baozi-kailei-privacy/studio/">
   <meta property="og:title" content="折点创意工作室 · Zhedian Studio">
-  <meta property="og:description" content="把灵感折成游戏。来看看我们的休闲游戏《包子开擂》。">
+  <meta property="og:description" content="来《喵喵果摊》和小猫一起摆夜市，或在《包子开擂》跟着节拍争当大胃王。">
+  <meta property="og:url" content="https://qweqwewer.github.io/baozi-kailei-privacy/studio/">
   <meta property="og:image" content="https://qweqwewer.github.io/baozi-kailei-privacy/studio/logo.png">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="logo.png">
-  <link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="studio.css?v=2">
 </head>
 <body>
   <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
     <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l14-8Z" fill="currentColor"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
   </svg>
   <header id="home">
     <div class="wrap bar">
@@ -36,22 +39,41 @@
       <div class="wrap intro">
         <p class="caption" lang="en">Zhedian Studio</p>
         <h1 id="headline">把灵感<br>折成游戏<span aria-hidden="true"></span></h1>
-        <p class="lead">我们是折点创意工作室，<wbr>《包子开擂》的开发团队。</p>
+        <p class="lead">我们是折点创意工作室，<br><a href="#kitty-fruit-stand">《喵喵果摊》</a>和<a href="#baozi">《包子开擂》</a>的开发团队。</p>
         <a class="pill" href="#games">探索作品<svg aria-hidden="true"><use href="#down"/></svg></a>
       </div>
     </section>
     <section class="wrap showcase" id="games" aria-label="游戏作品">
-      <article>
+      <article id="kitty-fruit-stand" aria-labelledby="kitty-title">
         <div class="artwork">
-          <img src="baozi.webp" width="940" height="1670" alt="夕阳下的集市里，食客正捧着热包子，面前的蒸笼冒着热气">
+          <img src="kitty-fruit-stand.webp" width="1280" height="1280" alt="夜市灯笼下，小猫伸出爪子，把草莓和葡萄一笔连进果篮">
         </div>
         <div class="details">
-          <p class="caption">游戏作品</p>
+          <p class="caption">连线消除 · 果摊经营 · 同屏双人</p>
           <div class="game-title">
-            <img src="app-icon.webp" width="72" height="72" alt="">
-            <h2>包子开擂</h2>
+            <img src="kitty-icon.webp" width="72" height="72" alt="">
+            <h2 id="kitty-title">喵喵果摊</h2>
           </div>
-          <p class="summary">鲜肉包分高，吃多了却得停下来喝茶。上擂台前先搭配好口味，再跟着节拍点中亮起的包子，看看你能打出多少连击。</p>
+          <p class="summary">三颗草莓接三串葡萄，一笔全收！过关后把水果带回摊上，给熟客装篮，攒摊币换新桌布。夜市开局有十步，装满一篮就能赚回一步。把手机横过来，还能和朋友一起拼单，或来场 30 秒的消消赛。</p>
+          <a class="pill" href="kitty-gameplay.mp4" id="watch"><svg aria-hidden="true"><use href="#play"/></svg>观看实机演示</a>
+          <details class="trial">
+            <summary>安卓试玩版准备中</summary>
+            <p>试玩免费，无广告和内购。游玩需联网登录 TapTap，完成实名认证和防沉迷验证。是否参加通关榜由你选择。</p>
+            <p>换设备前，在游戏首页点「账号」同步云存档。确认显示「云存档已同步」后，在新设备上登录同一账号。</p>
+          </details>
+        </div>
+      </article>
+      <article id="baozi" aria-labelledby="baozi-title">
+        <div class="artwork">
+          <img src="baozi.webp" width="940" height="1670" loading="lazy" alt="夕阳下的集市里，食客正捧着热包子，面前的蒸笼冒着热气">
+        </div>
+        <div class="details">
+          <p class="caption">国风街机 · 手作包子 · 节奏打擂</p>
+          <div class="game-title">
+            <img src="app-icon.webp" width="72" height="72" loading="lazy" alt="">
+            <h2 id="baozi-title">包子开擂</h2>
+          </div>
+          <p class="summary">揉面、擀皮、包馅，指尖绕一圈，捏出八道褶。第一笼热包子送给街坊，下一笼带上擂台。鲜肉包分高，吃多了却得停下来喝茶。搭配好口味，跟着节拍点中亮起的包子，看看能打出多少连击。</p>
           <a class="pill" href="https://www.taptap.cn/app/1131333" target="_blank" rel="noopener noreferrer">在 TapTap 查看游戏<svg aria-hidden="true"><use href="#out"/></svg></a>
         </div>
       </article>
@@ -62,12 +84,52 @@
       <div class="email">
         <h2>联系我们</h2>
         <a href="mailto:570238118@qq.com">570238118@qq.com<svg aria-hidden="true"><use href="#out"/></svg></a>
+        <p>反馈问题时，请注明游戏名、设备型号和操作步骤。</p>
       </div>
       <div class="fine">
+        <a href="../kitty-fruit-stand/">《喵喵果摊》隐私政策</a>
         <a href="../">《包子开擂》隐私政策</a>
         <small>© 折点创意工作室 · Zhedian Studio</small>
       </div>
     </div>
   </footer>
+  <dialog id="demo" aria-labelledby="demo-title">
+    <form method="dialog">
+      <h2 id="demo-title">喵喵果摊 · 实机演示</h2>
+      <button aria-label="关闭演示" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </form>
+    <video controls playsinline preload="none" width="720" height="1400" aria-label="喵喵果摊前两关的连线、暂存水果与三星通关演示"></video>
+    <p role="alert" hidden>视频加载失败，请<a href="kitty-gameplay.mp4">直接打开视频</a>或稍后重试。</p>
+  </dialog>
+  <script>
+    const demo = document.getElementById('demo');
+    const watch = document.getElementById('watch');
+    const player = demo.querySelector('video');
+    const notice = demo.querySelector('[role="alert"]');
+    if (demo.showModal && player.canPlayType('video/mp4')) {
+      watch.setAttribute('aria-haspopup', 'dialog');
+      watch.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        demo.showModal();
+        player.src = watch.href;
+        player.play().catch(() => {
+          if (demo.open) player.focus();
+        });
+      });
+      player.addEventListener('error', () => {
+        if (demo.open) notice.hidden = false;
+      });
+      demo.addEventListener('click', event => {
+        if (event.target === demo) demo.close();
+      });
+      demo.addEventListener('close', () => {
+        player.pause();
+        player.removeAttribute('src');
+        player.load();
+        notice.hidden = true;
+      });
+    }
+  </script>
 </body>
 </html>
